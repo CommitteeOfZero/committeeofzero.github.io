@@ -24,13 +24,13 @@ Our current priority is 5pb./MAGES.'s Science Adventure (SciADV) series, which c
 
 ## Members
 
-_Members who are marked with an asterisk appear more than once in the list._
+_Members marked with an asterisk appear more than once on the list._
 
-_“CHAOS; Series” means all three of our full translation projects._
+_“CHAOS; Series” refers to all three of our full translation projects._
 
 #### Tech
 
-No matter who they may be, our techies are experts at what they do, and are able to reverse engineer the most obscure code, as well as build incredible tooling next to our main projects!
+No matter who they may be, our techies are experts at what they do. They're able to reverse engineer the most obscure code, as well as build incredible tooling next to our main projects!
 
 - **[Enorovan\*](https://x.com/Enorovan)**: Engineering Manager
 - **[Dextinfire](#)**: Impacto Engineer
@@ -45,7 +45,7 @@ No matter who they may be, our techies are experts at what they do, and are able
 
 ##### Translation
 
-Be it contribution to the (re-)translation of assets and scripts in improvement patches, or localization of games that have never left Japan, our translators are here.
+Be it contribution to the (re)translation of assets and scripts in improvement patches, or localization of games that have never left Japan, our translators are here.
 
 - **[ItsRigs](https://x.com/Chaos_World_300)**: CHAOS;HEAD Series Head Translator
 - **[ChrisGLink\*](https://x.com/ChrisGLink2)**: Head Editor / CHAOS; Series Translator
@@ -56,14 +56,14 @@ Be it contribution to the (re-)translation of assets and scripts in improvement 
 
 ##### Editing
 
-A good translation has to be enjoyable, gramatically correct and coherent, and that's what editing is for.
+A good translation has to be enjoyable, gramatically correct, and coherent, and that's what editing is for.
 
 - **[ChrisGLink\*](https://x.com/ChrisGLink2)**: Head Editor / CHAOS; Series Translator
 - **[Kumin\*](mailto:kumin@dareno.me)**: Editor / Song Editor
 
 #### Image Work
 
-Text is good but what would we do if our background images and our cutscenes were unreadable?
+Text is good, but what would we do if our background images and cutscenes were unreadable?
 
 - **[Cypert](https://x.com/CypertSystem)**: CG Editor
 - **[dusk](https://x.com/EpitaxyMeltdown)**: CG Cleaner
@@ -75,13 +75,13 @@ Text is good but what would we do if our background images and our cutscenes wer
 
 #### Karaoke Subtitles
 
-...And what are lyrics if we can't understand them nor sing them along?
+...And what are lyrics if we can't understand them or sing along?
 
 - **[zahj](mailto:zahj@dareno.me)**: Karaoke Subtitles
 
 #### Press Relations
 
-When we tweet that's them, basically.
+When we tweet, that's them, basically.
 
 - **[ChrisGLink\*](https://x.com/ChrisGLink2)**
 - **[Kumin\*](mailto:kumin@dareno.me)**
@@ -89,7 +89,7 @@ When we tweet that's them, basically.
 - **[solanni\*](https://x.com/solannileynkh)**: Japanese PR
 - **[Enorovan\*](https://x.com/Enorovan)**: Progress Reports
 
-### Inactive/Past members
+### Inactive/Past Members
 
 - **[SnowedEarth](#)**: TLC / Karaoke Subtitles
 - **[rimi](#)**: CG Editor
