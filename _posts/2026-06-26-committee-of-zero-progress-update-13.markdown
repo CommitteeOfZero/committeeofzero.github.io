@@ -73,31 +73,7 @@ And of course, for what will likely be for the last time, a reminder that all of
 
 ### Current Progress
 
-Note that the number of issues isn't final, and that issues themselves vary in size.
-
-<div id="milestones"></div>
-<script>
-fetch('https://api.github.com/repos/CommitteeOfZero/impacto/milestones')
-  .then(res => res.json())
-  .then(data => {
-    const container = document.getElementById('milestones');
-    data.sort((a, b) =>
-      b.title.localeCompare(a.title, undefined, { sensitivity: 'base' })
-    );
-    container.innerHTML = data.map(milestone =>
-      `<div style="border: 1px solid #fff; padding: 8px;">
-         <h3><a href="${milestone.html_url}" target="_blank" rel="noopener noreferrer">${milestone.title}</a></h3>
-         <ul>
-          <li><u>Open Issues:</u> ${milestone.open_issues}</li>
-          <li><u>Closed Issues:</u> ${milestone.closed_issues}</li>
-          <li><b><u>Total Completion:</u> ${((milestone.closed_issues/(milestone.open_issues + milestone.closed_issues))*100).toFixed(2)}%</b></li>
-         </ul>
-       </div>`
-    ).join('');
-  });
-</script>
-
-\* These values are fetched automatically.
+As of November 27th, 2026, Impacto is in 1.0.0.
 
 # All of this to say...?
 
