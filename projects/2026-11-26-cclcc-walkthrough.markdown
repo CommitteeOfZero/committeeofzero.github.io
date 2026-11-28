@@ -13,13 +13,13 @@ This is a 100% walkthrough for CHAOS;CHILD Love Chu☆Chu!!, designed to allow r
 
 # Character Routes
 
-Recommended route order is <i>Itou → Yui & Yuto → Nono → Hana → Hinae → Serika</i>; each time doing <i>Normal</i> before <i>Good,</i> when the choice exists.
+Recommended route order is <b><i>Itou → Yui & Yuto → Nono → Hana → Hinae → Serika</i></b>; each time doing <i>Normal</i> before <i>Good,</i> when the choice exists.
 
-As a general rule, in order to get a certain character's route, you must <u>answer the YES/NO questions with something fitting the desired character.</u>
+As a general rule, in order to get a certain character’s route, you must <u>answer the YES/NO questions with something fitting the desired character.</u>
 
 Once you are locked in a route, and <b>after you save</b>, you must <u>select positive on <b>all</b> delusions</u><b>—when positive is an available choice—</b>to obtain their <b>Good</b> End.
 
-Otherwise, you'll be stuck with the <b>Normal</b> End. It is recommended to <u>select negative on <b>all</b> delusions</u> when your objective is the Normal end, for efficiency purposes.
+Otherwise, you’ll be stuck with the <b>Normal</b> End. It is recommended to <u>select negative on <b>all</b> delusions</u> when your objective is the Normal end, for efficiency purposes.
 
 ### Starting off
 
@@ -36,6 +36,11 @@ Otherwise, you'll be stuck with the <b>Normal</b> End. It is recommended to <u>s
 * **First YES/NO trigger:** Select <u>NO/YES/NO/NO/NO</u>.
  * **Second YES/NO trigger:** Select <u>NO/NO/NO/NO</u>.
 
+<details>
+    <summary>WARNING</summary>
+If you want to get this route’s Good End, on top of selecting all positive delusions, <u>do not make any mistake during the route’s Map Trigger.</u>
+</details>
+
 ### Nono Route
 
 * **First YES/NO trigger:** Select <u>NO/NO/NO/NO</u>.
@@ -45,6 +50,11 @@ Otherwise, you'll be stuck with the <b>Normal</b> End. It is recommended to <u>s
 
 * **First YES/NO trigger:** Select <u>NO/YES/NO/YES/YES</u>.
 * **Second YES/NO trigger:** Select <u>YES/NO/NO/YES/YES</u>.
+
+<details>
+    <summary>WARNING</summary>
+This route does not have a Good End.
+</details>
 
 ### Hinae Route
 
@@ -65,7 +75,7 @@ If you’ve already completed Serika Route, the True End should unlock the insta
 
 After finishing all of this, there should be one remaining delusion that have not yet been read.
 
-* In Serika Route, choose <u>the delusion you haven't picked</u>.
+* In Serika Route, choose <u>the delusion you haven’t picked</u>.
 
 # Additional Info
 

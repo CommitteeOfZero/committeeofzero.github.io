@@ -29,7 +29,7 @@ There is one bad ending in this route, triggered by making too many mistakes on 
 
 # Routes
 
-<p>The recommended route order is <i>Common Route (Ending A) → B → Nanami → Yua → Ayase → Kozue → Sena → Rimi → Blue Sky (Ending AA).</i></p>
+<p>The recommended route order is <b><i>Common Route (Ending A) → B → Nanami → Yua → Ayase → Kozue → Sena → Rimi → Blue Sky (Ending AA).</i></b></p>
 
 ### Crying Sky (Ending B)
 

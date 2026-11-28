@@ -4,73 +4,60 @@ layout: post
 permalink: "/projects/chlcc-walkthrough.html"
 active_tab: guides
 date: 2026-11-26 00:00:00 +0100
-excerpt: <p>A 100% walkthrough for CHAOS;CHILD, designed to allow readers to play through in the optimal route order while unlocking every scene, CG, music track, and tip along the way (with the exception of neutral delusion choices and incorrect map answers)</p>
+excerpt: <p>A 100% walkthrough for CHAOS;HEAD Love Chu☆Chu!, designed to allow readers to play through in the optimal route order while unlocking every scene, CG, music track, and tip along the way (with the exception of neutral delusion choices and incorrect map answers)</p>
 ---
 
 [← Back to project page]({{ "/projects/lcc-dp-patch.html" | relative_url }})
 
-This is a 100% walkthrough for CHAOS;CHILD Love Chu☆Chu!!, designed to allow readers to play through in the optimal route order while unlocking every scene, CG, music track, and tip along the way (with the exception of neutral delusion choices and incorrect map answers).
+This is a 100% walkthrough for CHAOS;HEAD Love Chu☆Chu!, designed to allow readers to play through in the optimal route order while unlocking every scene, CG, music track, and tip along the way (with the exception of neutral delusion choices and incorrect map answers).
 
 # Character Routes
 
-Recommended route order is <i>Itou → Yui & Yuto → Nono → Hana → Hinae → Serika</i>; each time doing <i>Normal</i> before <i>Good,</i> when the choice exists.
+The recommended route order is <b><i>Common Route → Nanami → Yua → Ayase → Kozue → Sena → Rimi</i></b>.
 
-As a general rule, in order to get a certain character's route, you must <u>answer the YES/NO questions with something fitting the desired character.</u>
+As a general rule, in order to get a certain character’s route, you must <u>play through three different delusions involving one specific character as the main lead.</u> The main lead can be inferred depending on who is on screen during the delusion trigger, as well as text that scrolls across the screen when selecting what we will refer as “positive” (left) or “negative” (right).
 
-Once you are locked in a route, and <b>after you save</b>, you must <u>select positive on <b>all</b> delusions</u><b>—when positive is an available choice—</b>to obtain their <b>Good</b> End.
+### Common Route
 
-Otherwise, you'll be stuck with the <b>Normal</b> End. It is recommended to <u>select negative on <b>all</b> delusions</u> when your objective is the Normal end, for efficiency purposes.
+Select any delusions you want, but avoid viewing three or more positive delusions of a specific character during this playthrough, as this will cause you to branch into that character’s route early.
 
-### Starting off
+### Nanami Route
 
-- After some reading, the first YES/NO trigger will appear. Before you reach this point, please  **save regularly**, and **lock the closest one**.
+Select positive for the first delusion trigger, negative for the sixth, and positive for the twelfth.
 
-### Itou Route
+### Yua Route
 
-* **First YES/NO trigger:** Select <u>NO/NO/NO/NO</u>.
-* **Second YES/NO trigger:** Select <u>YES/YES/YES/YES</u>. 
-	* You can save before this second trigger to win a few seconds when trying to access Nono Route.
+Select negative for the second delusion trigger, positive for the fifth, and positive for the eighth. Then, save at the subsequent trigger. Finally:
+<details>
+    <summary>SPOILER</summary>
+Pick positive to enter Yua Route, or negative for Mia Route.
+</details>
 
-### Yui & Yuto Route
+### Ayase Route
 
-* **First YES/NO trigger:** Select <u>NO/YES/NO/NO/NO</u>.
- * **Second YES/NO trigger:** Select <u>NO/NO/NO/NO</u>.
+Select positive for the fourth delusion trigger, negative for the fifth, and positive for the ninth.
 
-### Nono Route
+### Kozue Route
 
-* **First YES/NO trigger:** Select <u>NO/NO/NO/NO</u>.
-* **Second YES/NO trigger:** Select <u>YES/YES/NO/YES/NO</u>.
+Select negative for the third delusion trigger, positive for the sixth, and positive for the eleventh.
 
-### Hana Route
+### Sena Route
 
-* **First YES/NO trigger:** Select <u>NO/YES/NO/YES/YES</u>.
-* **Second YES/NO trigger:** Select <u>YES/NO/NO/YES/YES</u>.
+Select positive for the third delusion trigger, negative for the fourth, and positive for the tenth.
 
-### Hinae Route
+### Rimi Route
 
-* **First YES/NO trigger:** Select <u>NO/YES/YES/YES/NO</u>.
-* **Second YES/NO trigger:** Select <u>NO/YES/NO/NO/YES</u>.
-
-### Serika Route
-
-* **First YES/NO trigger:** Select <u>YES/YES/YES/YES</u>.
-* **Second YES/NO trigger:** Select <u>YES/YES/YES/YES</u>.
-
-# True End
-
-If you’ve already completed Serika Route, the True End should unlock the instant you finish it.
+Select negative for the first delusion trigger, positive for the second, and positive for the seventh.
 
 ---
-# The Remaining Delusion
+# The Remaining Delusions
 
-After finishing all of this, there should be one remaining delusion that have not yet been read.
-
-* In Serika Route, choose <u>the delusion you haven't picked</u>.
+After finishing all of this, there should be only remain the seventh to twelfth negative delusions if you haven’t done them while heading for Common Route’s end.
 
 # Additional Info
 
-* There is an achievement related to the Itou Route. It involves completing it a grand total of five times. Thus, load the save you created at the start of it, and skip through it four more times.
-* There is an achievement related to delusion triggers. It involves completing a route while <u>selecting neutral on <b>all</b> delusions</u>. Pick the route of your choice. 
 * There is an achievement for reading all the tips. Read them all (or just select them all to mark them as read) in order to receive this achievement.
+* There is an achievement for skipping through a certain amount of text, for a certain amount of time.
+* There is an achievement for reaching an ending without having any delusion.
 
 [← Back to project page]({{ "/projects/lcc-dp-patch.html" | relative_url }})

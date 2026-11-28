@@ -19,7 +19,7 @@ You need to play the common route first in order to unlock the others. If you wa
 
 # Character Routes
 
-<p><br>Recommended route order is <i>Dark Sky End → Deep Sky End → Dream/Another Sky End → Real Sky End</i>.<br>However, <i>Dark Sky End → Dream/Another End → Deep Sky End → Real Sky End</i> is also acceptable.</p>
+<p><br>Recommended route order is <b><i>Dark Sky End → Deep Sky End → Dream/Another Sky End → Real Sky End</i></b>.<br>However, <b><i>Dark Sky End → Dream/Another End → Deep Sky End → Real Sky End</i></b> is also acceptable.</p>
 
 <p>As a general rule, in order to get a certain character's route, you must <u>select positive on all delusions involving that character.</u><br>The following instructions, for the most part, do not specify <i>exactly</i> which delusions are necessary to obtain any given route, but following them will still allow one to obtain said route.</p>
 
