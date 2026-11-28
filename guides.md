@@ -25,3 +25,4 @@ active_tab: guides
 #### Technical Guides
 
 - [Installing Patches on Linux and Steam Deck]({{ "/projects/coz-linux-deck.html" | relative_url }})
+- [Love Chu☆Chu!!! Dumping Guide]({{ "/projects/lccdp-dumping-guide.html" | relative_url }})

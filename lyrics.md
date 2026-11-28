@@ -25,4 +25,4 @@ active_tab: lyrics
 #### Love Chu☆Chu!!! Double Pack
 
 - [A Lovely Bug with Chaotic Moves?!]({{ "/lyrics/a-lovely-bug-with-chaotic-moves.html" | relative_url }}) (Switch Opening)
-- [D.P.]({{ "/lyrics/dp.html" | relative_url }}) (Trailer 2/CHAOS;HEAD Anime Blu-Ray Ending)
+- [D.P.]({{ "/lyrics/dp.html" | relative_url }}) (Trailer 2/CHAOS;HEAD Anime Blu-ray Ending)
