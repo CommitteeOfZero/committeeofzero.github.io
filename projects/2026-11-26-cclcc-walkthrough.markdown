@@ -7,7 +7,7 @@ date: 2026-11-26 00:00:00 +0100
 excerpt: <p>A 100% walkthrough for CHAOS;CHILD Love Chu☆Chu!!, designed to allow readers to play through in the optimal route order while unlocking every scene, CG, music track, and tip along the way (with the exception of neutral delusion choices and incorrect map answers)</p>
 ---
 
-[← Back to project page]({{ "/projects/lcc-dp-patch.html" | relative_url }})
+[← Back to project page]({{ "/projects/cclcc-patch.html" | relative_url }})
 
 This is a 100% walkthrough for CHAOS;CHILD Love Chu☆Chu!!, designed to allow readers to play through in the optimal route order while unlocking every scene, CG, music track, and tip along the way (with the exception of neutral delusion choices and incorrect map answers).
 
@@ -83,4 +83,4 @@ After finishing all of this, there should be one remaining delusion that have no
 * There is an achievement related to delusion triggers. It involves completing a route while <u>selecting neutral on <b>all</b> delusions</u>. Pick the route of your choice. 
 * There is an achievement for reading all the tips. Read them all (or just select them all to mark them as read) in order to receive this achievement.
 
-[← Back to project page]({{ "/projects/lcc-dp-patch.html" | relative_url }})
+[← Back to project page]({{ "/projects/cclcc-patch.html" | relative_url }})

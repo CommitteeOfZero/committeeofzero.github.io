@@ -4,12 +4,12 @@ layout: post
 permalink: "/projects/chlcc-walkthrough.html"
 active_tab: guides
 date: 2026-11-26 00:00:00 +0100
-excerpt: <p>A 100% walkthrough for CHAOS;HEAD Love Chu☆Chu!, designed to allow readers to play through in the optimal route order while unlocking every scene, CG, music track, and tip along the way (with the exception of neutral delusion choices and incorrect map answers)</p>
+excerpt: <p>A 100% walkthrough for CHAOS;HEAD Love Chu☆Chu!, designed to allow readers to play through in the optimal route order while unlocking every scene, CG, music track, and tip along the way (with the exception of neutral delusion choices)</p>
 ---
 
-[← Back to project page]({{ "/projects/lcc-dp-patch.html" | relative_url }})
+[← Back to project page]({{ "/projects/chlcc-patch.html" | relative_url }})
 
-This is a 100% walkthrough for CHAOS;HEAD Love Chu☆Chu!, designed to allow readers to play through in the optimal route order while unlocking every scene, CG, music track, and tip along the way (with the exception of neutral delusion choices and incorrect map answers).
+This is a 100% walkthrough for CHAOS;HEAD Love Chu☆Chu!, designed to allow readers to play through in the optimal route order while unlocking every scene, CG, music track, and tip along the way (with the exception of neutral delusion choices).
 
 # Character Routes
 
@@ -60,4 +60,4 @@ After finishing all of this, there should be only remain the seventh to twelfth 
 * There is an achievement for skipping through a certain amount of text, for a certain amount of time.
 * There is an achievement for reaching an ending without having any delusion.
 
-[← Back to project page]({{ "/projects/lcc-dp-patch.html" | relative_url }})
+[← Back to project page]({{ "/projects/chlcc-patch.html" | relative_url }})
