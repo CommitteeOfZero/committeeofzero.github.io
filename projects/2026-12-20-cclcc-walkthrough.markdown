@@ -17,7 +17,7 @@ Recommended route order is <b><i>Itou → Yui & Yuto → Nono → Hana → Hinae
 
 As a general rule, in order to get a certain character’s route, you must <u>answer the YES/NO questions with something fitting the desired character.</u>
 
-Once you are locked in a route, and <b>after you save</b>, you must <u>select positive on <b>all</b> delusions</u><b>—when positive is an available choice—</b>to obtain their <b>Good</b> End.
+Once you are locked in a route, and <b>after you save</b>, you must <u>select positive on <b>all</b> delusions</u><b>—when positive is an available choice—</b>to obtain their <b>Good</b> End, only once you’ve attained their Normal End.
 
 Otherwise, you’ll be stuck with the <b>Normal</b> End. It is recommended to <u>select negative on <b>all</b> delusions</u> when your objective is the Normal end, for efficiency purposes.
 
