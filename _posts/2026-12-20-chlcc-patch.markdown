@@ -32,7 +32,7 @@ If you want a spoiler-free guide on how to obtain every ending, you can find one
 {% include thumb.html fullsize="/uploads/chlcc_translation.png" thumb="/uploads/chlcc_translation_thumb.png" caption="Translation" %}
 {% include thumb.html fullsize="/uploads/chlcc_videos.png" thumb="/uploads/chlcc_videos_thumb.png" caption="Translated Songs & Insert Songs" %}
 {% include thumb.html fullsize="/uploads/chlcc_images.png" thumb="/uploads/chlcc_images_thumb.png" caption="Translated CGs" %}
-{% include thumb.html fullsize="/uploads/chlcc_overlay_subs.png" thumb="/uploads/chlcc_overlay_thumb.png" caption="Overlay" %}
+{% include thumb.html fullsize="/uploads/chlcc_overlay.png" thumb="/uploads/chlcc_overlay_thumb.png" caption="Overlay" %}
 {% include thumb.html fullsize="/uploads/chlcc_bonus_videos.png" thumb="/uploads/chlcc_bonus_videos_thumb.png" caption="Bonus PSP Videos" %}
 {% include thumb.html fullsize="/uploads/chlcc_achievements.png" thumb="/uploads/chlcc_achievements_thumb.png" caption="Achievements" %}
 
