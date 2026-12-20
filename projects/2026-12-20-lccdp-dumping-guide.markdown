@@ -50,9 +50,14 @@ HEN consoles can’t decrypt .ISOs, and will thus require additional steps.
 1. Launch ManaGunZ.
 2. (CFW) Enable “MGZ log” in the settings (prevents possible issues).
 3. Select CHAOS;HEAD らぶChu☆Chu! and press triangle.
+    ![CHAOS;HEAD Love Chu☆Chu! in ManaGunZ]({{ "/uploads/lccdp_chlcc_dump_managunz_list.png" | absolute_url }}){: style="max-width: 100%; max-height: 400px; width: auto; height: auto;"}
     1. (CFW) Select “Dump decrypted Blu-Ray disc.”
     2. (HEN) Select “Dump encrypted Blu-Ray disc.”
-4. Transfer the game ISO to your PC via FTP, flash drive, or any other way.
+
+![ManaGunZ Game Options menu]({{ "/uploads/lccdp_chlcc_dump_managunz_options.png" | absolute_url }}){: style="max-width: 100%; max-height: 400px; width: auto; height: auto;"}
+
+4. Select dump directory and press X.
+5. Transfer the game ISO to your PC via FTP, flash drive, or any other way.
 
 ##### On your PC
 
@@ -84,6 +89,8 @@ SHA1: <code>A80D463634E626781268BB2BE803B3FA42CCB0C8</code>
 1. Insert the flash drive into your PlayStation 4, and slide in the disc.
 2. Open Itemzflow, and select CHAOS;CHILD らぶChu☆Chu!!
 3. Select “Dump,” “Dump All,” and wait for the process to finish. You may choose “no” while prompted for GP4 creation.
+![Dump option in Itemzflow]({{ "/uploads/lccdp_cclcc_dump_itemzflow.png" | absolute_url }}){: style="max-width: 100%; max-height: 400px; width: auto; height: auto;"}
+
 4. You now have a dump of the game on you flash drive, and can transfer the files to your PC.
 
 #### Verifying dump decryption
