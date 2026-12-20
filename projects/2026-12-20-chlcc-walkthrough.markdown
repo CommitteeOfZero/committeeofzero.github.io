@@ -3,7 +3,7 @@ title: "CHAOS;HEAD Love Chu☆Chu! 100% Spoiler-free Walkthrough"
 layout: post
 permalink: "/projects/chlcc-walkthrough.html"
 active_tab: guides
-date: 2026-11-26 00:00:00 +0100
+date: 2026-12-20 00:00:00 +0100
 excerpt: <p>A 100% walkthrough for CHAOS;HEAD Love Chu☆Chu!, designed to allow readers to play through in the optimal route order while unlocking every scene, CG, music track, and tip along the way (with the exception of neutral delusion choices)</p>
 ---
 

@@ -3,7 +3,7 @@ title: "Irrational and Indisputable Conviction"
 layout: post
 permalink: "/lyrics/irrational-and-indisputable-conviction.html"
 active_tab: lyrics
-date: 2026-11-28 00:00:00 +0000
+date: 2026-12-20 00:00:00 +0000
 excerpt: <p>Lyrics for “Irrational and Indisputable Conviction.”</p>
 ---
 

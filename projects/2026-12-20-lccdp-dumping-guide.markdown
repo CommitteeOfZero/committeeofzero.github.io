@@ -3,7 +3,7 @@ title: "Love Chu☆Chu!!! Dumping Guide"
 layout: page
 permalink: "/projects/lccdp-dumping-guide.html"
 active_tab: guides
-date: 2026-11-26 00:00:00 +0100
+date: 2026-12-20 00:00:00 +0100
 excerpt: <p>Dumping guide for our Love Chu☆Chu!!! patches.</p>
 ---
 

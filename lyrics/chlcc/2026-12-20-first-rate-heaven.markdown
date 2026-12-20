@@ -3,13 +3,13 @@ title: "First-Rate Heaven"
 layout: post
 permalink: "/lyrics/first-rate-heaven.html"
 active_tab: lyrics
-date: 2026-11-28 00:00:00 +0000
+date: 2026-12-20 00:00:00 +0000
 excerpt: <p>Lyrics for “First-Rate Heaven.”</p>
 ---
 
 Everybody, it’s a first-rate heaven, rainy days will surely clear up for you!<br>
 Everybody, it’s a first-rate heaven, “I love you” is the magic I cast upon you!<br>
-Everybody, it’s a first-rate heaven, que serán me de, check it out baby!<br>
+Everybody, it’s a first-rate heaven, que serán me de, check it out, baby!<br>
 Everybody, it’s a first-rate heaven, you’re my precious darling!
 
 Yeaaah! Don’t you let go of my hand—let’s become one!<br>
@@ -30,7 +30,7 @@ Love and hate: they’re the two sides of the same Chu Chu Love coin<br>
 
 Everybody, it’s a first-rate heaven, rainy days will surely clear up for you!<br>
 Everybody, it’s a first-rate heaven, “I love you” is the magic I cast upon you!<br>
-Everybody, it’s a first-rate heaven, que serán me de, check it out baby!<br>
+Everybody, it’s a first-rate heaven, que serán me de, check it out, baby!<br>
 Everybody, it’s a first-rate heaven, you’re my precious darling!
 
 Yeaaah! Don’t you let go of my hand—let’s become one!<br>
@@ -56,7 +56,7 @@ Love and hate: they’re the two sides of the same Chu Chu Love coin
 
 Everybody, it’s a first-rate heaven, rainy days will surely clear up for you!<br>
 Everybody, it’s a first-rate heaven, “I love you” is the magic I cast upon you!<br>
-Everybody, it’s a first-rate heaven, que serán me de, check it out baby!<br>
+Everybody, it’s a first-rate heaven, que serán me de, check it out, baby!<br>
 Everybody, it’s a first-rate heaven, you’re my precious darling!
 
 [← Back to lyrics page]({{ "/lyrics" | relative_url }})

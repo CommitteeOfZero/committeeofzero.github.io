@@ -46,7 +46,7 @@ active_tab: projects
 - [CHAOS;HEAD Love Chu☆Chu! Translation Patch & Port]({{ "/projects/chlcc-patch.html" | relative_url }})
   <img style="width: 16px; height: 16px; margin: auto;" src="{{ "/assets/plat-icon-switch.svg" | relative_url }}">
   <img style="width: 16px; height: 16px; margin: auto;" src="{{ "/assets/plat-icon-android.svg" | relative_url }}">
-- [CHAOS;CHILD Love Chu☆Chu!!Translation Patch & Port]({{ "/projects/cclcc-patch.html" | relative_url }})
+- [CHAOS;CHILD Love Chu☆Chu!! Translation Patch & Port]({{ "/projects/cclcc-patch.html" | relative_url }})
   <img style="width: 16px; height: 16px; margin: auto;" src="{{ "/assets/plat-icon-switch.svg" | relative_url }}">
   <img style="width: 16px; height: 16px; margin: auto;" src="{{ "/assets/plat-icon-android.svg" | relative_url }}">
 - STEINS;GATE RE:BOOT Improvement Patch

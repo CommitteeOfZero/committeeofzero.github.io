@@ -3,7 +3,7 @@ title: "A Lovely Bug with Chaotic Moves?!"
 layout: post
 permalink: "/lyrics/a-lovely-bug-with-chaotic-moves.html"
 active_tab: lyrics
-date: 2026-11-28 00:00:00 +0000
+date: 2026-12-20 00:00:00 +0000
 excerpt: <p>Lyrics for “A Lovely Bug with Chaotic Moves?!”</p>
 ---
 

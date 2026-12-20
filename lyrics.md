@@ -26,3 +26,4 @@ active_tab: lyrics
 
 - [A Lovely Bug with Chaotic Moves?!]({{ "/lyrics/a-lovely-bug-with-chaotic-moves.html" | relative_url }}) (Switch Opening)
 - [D.P.]({{ "/lyrics/dp.html" | relative_url }}) (Trailer 2/CHAOS;HEAD Anime Blu-ray Ending)
+- [Fortune☆LOVE Night]({{ "/lyrics/fortune-love-night.html" | relative_url }}) (Trailer 3/Seira Orgel Character Song)

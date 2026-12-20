@@ -3,7 +3,7 @@ title: "Toward the Boundless Blue Sky"
 layout: post
 permalink: "/lyrics/toward-the-boundless-blue-sky.html"
 active_tab: lyrics
-date: 2026-11-28 00:00:00 +0000
+date: 2026-12-20 00:00:00 +0000
 excerpt: <p>Lyrics for “Toward the Boundless Blue Sky.”</p>
 ---
 
