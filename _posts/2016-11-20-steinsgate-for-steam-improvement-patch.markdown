@@ -157,19 +157,19 @@ In the launcher, click _More Settings_ if you haven't already, go to the _Contro
 
 ### Game shows an error about `mgs::Audio::CPlayer::InitializeXaudio()`
 
-![XAudio2 error]({{ "/uploads/error_xaudio.png" | absolute_url }})
+![XAudio2 error]({{ "/uploads/error_xaudio.png" | relative_url }})
 
 Install [DirectX 9.0c](https://www.microsoft.com/en-us/download/details.aspx?id=35) and try again.
 
 ### Installer shows an error about `MSVCP140_1.dll`
 
-![MSVCP140.dll error]({{ "/uploads/error_vcruntime_sg0_steam.png" | absolute_url }})
+![MSVCP140.dll error]({{ "/uploads/error_vcruntime_sg0_steam.png" | relative_url }})
 
 Install [Visual C++ Redistributable](https://aka.ms/vs/16/release/vc_redist.x86.exe) (32-bit version, vc_redist.x86.exe - regardless of your system) and try again.
 
 ### Installer shows an error about `api-ms-win-crt-runtime-l1-1-0.dll`
 
-![UCRT error]({{ "/uploads/error_ucrt.png" | absolute_url }})
+![UCRT error]({{ "/uploads/error_ucrt.png" | relative_url }})
 
 Update Windows. You may need to install the Visual C++ Redistributable again afterwards (file above) - use “Repair” when prompted.
 
