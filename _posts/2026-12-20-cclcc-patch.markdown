@@ -157,7 +157,7 @@ If you're having a problem not covered here, please [ask us on Discord](https://
   - **Song Translations**: MarchEternal, Enorovan
   - **Opening Video Editors**: miilko, lkprod
 - **Other**
-  - **Quality Assurance**: Bassman, Fifi, MarchEternal, Quess Phaedrus, Sam, Smoke, vimiani, wacker
+  - **Quality Assurance**: Bassman, Fifi, MarchEternal, Quess Phaedrus, receptmeltwater, Smoke, vimiani, wacker
   - **Special Thanks**: miilko, naso137, Kenney (kenney.nl), ...And all of you, Chu Chu Loves.
 
 ---

@@ -150,7 +150,7 @@ If you're having a problem not covered here, please [ask us on Discord](https://
   - **Subtitler**: zahj
   - **Song Translations**: MarchEternal, Enorovan
 - **Other**
-  - **Quality Assurance**: Bassman, Jake, Sam, Smoke, wacker, Rei, Quess Phaedrus
+  - **Quality Assurance**: Bassman, Jake, receptmeltwater, Smoke, wacker, Rei, Quess Phaedrus
   - **Special Thanks**: Try-Z from Gero Saga, miilko, naso137, Kenney (kenney.nl), ...And all of you, Chu Chu Loves.
 
 ---
