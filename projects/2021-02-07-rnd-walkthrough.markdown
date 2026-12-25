@@ -13,7 +13,7 @@ This is a 100% walkthrough for ROBOTICS;NOTES DaSH, designed to allow readers to
 
 <p><i>(Note: Route names are omitted to avoid spoilers.)</i></p>
 
-<p>Recommended route order is <i>Mesopause Converter → Plasmapause Resistor → Exopause Thyristor → Thermopause Emulator → Ionopause Thermistor → Magnetopause Attenuator → Heliopause Processor</i>.</p>
+<p>Recommended route order is <i>Thermopause Emulator → Plasmapause Resistor → Mesopause Converter → Exopause Thyristor → Ionopause Thermistor → Magnetopause Attenuator → Heliopause Processor</i>.</p>
 
 <p>As a general rule, the route you get will depend on the <u>places you go to during map triggers, and which character you encounter.</u></p>
 
@@ -23,21 +23,32 @@ This is a 100% walkthrough for ROBOTICS;NOTES DaSH, designed to allow readers to
 
 To avoid making this guide too lengthy but also explain how to get all of the achievements, we will give you one piece of advice: every time you enter a location you have never seen before, get your PokeCom out and check ‘IRUO.’ to gather as many geotags as possible.
 
-### Mesopause Converter:
+### Thermopause Emulator:
 
 - Start the game and progress until you are asked to choose a location to search. This will be Map Trigger Sequence 1. Create <strong>SAVE 01</strong> right before the trigger and <strong>lock</strong> it.
+- Select <u>Main Stage</u>, then <u>Front of Man from the Sea Statue</u>.
+- Progress until Map Trigger Sequence 2.
+- Select <u>Food Court</u>.
+- Progress until Map Trigger Sequence 3.
+- Select <u>Main Stage</u>.
+
+### Plasmapause Resistor:
+
+- Load <strong>SAVE 01</strong>.
 - Select <u>Front of Man from the Sea Statue</u>.
 - Progress until Map Trigger Sequence 2. Create <strong>SAVE 02</strong> right before the trigger and <b>lock</b> it as well.
+- Select <u>Front of Man from the Sea Statue</u>, then <u>Food Court</u>.
+- Progress until Map Trigger Sequence 3. Create <strong>SAVE 03</strong> right before the trigger and <b>lock</b> it as well.
+- Select <u>Main Stage</u>.
+
+
+### Mesopause Converter:
+
+- Load <strong>SAVE 02</strong>.
 - Select <u>Food Court</u>.
 - Progress until Map Trigger Sequence 3.
 - Select <u>Battle Robots Venue</u>, then <u>Main Stage</u>.
 
-### Plasmapause Resistor:
-
-- Load <strong>SAVE 02</strong>.
-- Select <u>Front of Man from the Sea Statue</u>, then <u>Food Court</u>.
-- Progress until Map Trigger Sequence 3. Create <strong>SAVE 03</strong> right before the trigger and <b>lock</b> it as well.
-- Select <u>Main Stage</u>.
 
 ### Exopause Thyristor:
 
@@ -46,14 +57,6 @@ To avoid making this guide too lengthy but also explain how to get all of the ac
 - Progress until Map Trigger Sequence 3.
 - Select <u>Main Stage</u>.
 
-### Thermopause Emulator:
-
-- Load <strong>SAVE 01</strong>.
-- Select <u>Main Stage</u>, then <u>Front of Man from the Sea Statue</u>.
-- Progress until Map Trigger Sequence 2.
-- Select <u>Food Court</u>.
-- Progress until Map Trigger Sequence 3.
-- Select <u>Main Stage</u>.
 
 ### Ionopause Thermistor:
 
