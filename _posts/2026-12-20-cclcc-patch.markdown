@@ -136,7 +136,41 @@ We’ve made it extremely easy to support other languages or even mods. Please r
 3. Run `ImpactoInstallerWeb-<OS>`. **Warning:** Has sound.
 4. Follow the installation steps.
 
+# FAQ
+
+**How do I...**
+  - Change the resolution
+  - Change to borderless, fullscreen, or windowed mode
+  - Switch between English and Japanese 
+
+Change these settings from the overlay accessed via Shift-0, Left-Stick Press, or 3-finger tap.
+
+**Where are my saves?**
+- Windows: %USERPROFILE%\Documents\My Games\Committee of Zero\Impacto
+- Linux: ~/.local/share/Committee of Zero/Impacto/saves
+- macOS: ~/Library/Application Support/Committee of Zero/Impacto/saves
+
+**How do I add the game to Steam?**
+Specify the Impacto executable at the path you specified when installing, add to the launch options `-g cclcc`.
+
+**I forgot to create a Desktop shortcut during the install!**
+If you didn't disable Start Menu shortcut, you can drag and drop it from the start menu to the Desktop. Otherwise you can right click on the Desktop and create a shortcut, using the same parameters as listed in Steam shortcuts.
+
+**Android/Switch support?**
+Coming Soon.
+
+**Can I use other versions than the PS4 game with the port?**
+Switch asset support will come soon.
+Vita asset support may or may not also come in the future.
+
+**Will there be native patches for these games, not through Impacto?**
+These patches greatly leverage the freedom of our own engine reimplementation, allowing us to more easily translate more parts of the game, improve the presentation in English, provide more QoL features, and fix more bugs.
+It would be near impossible to achieve feature-parity with a native patch on the original games, so the patches will remain exclusive to Impacto.
+
 # Troubleshooting
+My game is immediately closing.
+- Check that your game assets are decrypted, during the installation, you can press "Validate File Integrity" when selecting your assets to do so.
+
 
 If you're having a problem not covered here, please [ask us on Discord](https://discord.gg/rq4GGCh) about it.
 
