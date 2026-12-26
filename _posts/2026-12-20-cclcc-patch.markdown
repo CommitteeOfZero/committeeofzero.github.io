@@ -163,6 +163,10 @@ Coming Soon.
 Switch asset support will come soon.
 Vita asset support may or may not also come in the future.
 
+**Will there be native patches for these games, not through Impacto?**
+These patches greatly leverage the freedom of our own engine reimplementation, allowing us to more easily translate more parts of the game, improve the presentation in English, provide more QoL features, and fix more bugs.
+It would be near impossible to achieve feature-parity with a native patch on the original games, so the patches will remain exclusive to Impacto.
+
 # Troubleshooting
 My game is immediately closing.
 - Check that your game assets are decrypted, during the installation, you can press "Validate File Integrity" when selecting your assets to do so.

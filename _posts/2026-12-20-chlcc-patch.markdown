@@ -144,7 +144,7 @@ Change these settings from the overlay accessed via Shift-0, Left-Stick Press, o
 - Linux: ~/.local/share/Committee of Zero/Impacto/saves
 - macOS: ~/Library/Application Support/Committee of Zero/Impacto/saves
 
-**How do I add the game to Steam?**  
+**How do I add the game to Steam?**
 Specify the Impacto executable at the path you specified when installing, add to the launch options `-g chlcc`.
 
 **I forgot to create a Desktop shortcut during the install!**
@@ -157,6 +157,10 @@ Coming Soon.
 Switch asset support will come soon.
 Xbox 360 and Vita support may or may not come in the future.
 The PSP version of the game is not on the MAGES. engine, so this version will never be supported.
+
+**Will there be native patches for these games, not through Impacto?**
+These patches greatly leverage the freedom of our own engine reimplementation, allowing us to more easily translate more parts of the game, improve the presentation in English, provide more QoL features, and fix more bugs.
+It would be near impossible to achieve feature-parity with a native patch on the original games, so the patches will remain exclusive to Impacto.
 
 # Troubleshooting
 My game is immediately closing.
