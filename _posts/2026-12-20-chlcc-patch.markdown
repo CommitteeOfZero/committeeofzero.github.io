@@ -135,9 +135,9 @@ We’ve made it extremely easy to support other languages or even mods. Please r
 **How do I...**
   - Change the resolution
   - Change to borderless, fullscreen, or windowed mode
-  - Switch between English and Japanese 
-   
-Change these settings from the overlay accessed via Shift-0, Left-Stick Press, or 3-finger tap
+  - Switch between English and Japanese
+
+Change these settings from the overlay accessed via Shift-0, Left-Stick Press, or 3-finger tap.
 
 **Where are my saves?**
 - Windows: %USERPROFILE%\Documents\My Games\Committee of Zero\Impacto
@@ -147,14 +147,16 @@ Change these settings from the overlay accessed via Shift-0, Left-Stick Press, o
 **How do I add the game to Steam?**  
 Specify the Impacto executable at the path you specified when installing, add to the launch options `-g chlcc`.
 
-**I forgot to create a Desktop shortcut during the install!**  
+**I forgot to create a Desktop shortcut during the install!**
 If you didn't disable Start Menu shortcut, you can drag and drop it from the start menu to the Desktop. Otherwise you can right click on the Desktop and create a shortcut, using the same parameters as listed in Steam shortcuts.
 
-**Android/Switch support?**  
-Coming Soon
+**Android/Switch support?**
+Coming Soon.
 
-**I bought the Switch versions of the games, can I use them with the port?**  
-Soon
+**Can I use other versions than the PS3 game with this port?**
+Switch asset support will come soon.
+Xbox 360 and Vita support may or may not come in the future.
+The PSP version of the game is not on the MAGES. engine, so this version will never be supported.
 
 # Troubleshooting
 My game is immediately closing.

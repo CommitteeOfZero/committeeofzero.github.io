@@ -142,25 +142,26 @@ We’ve made it extremely easy to support other languages or even mods. Please r
   - Change the resolution
   - Change to borderless, fullscreen, or windowed mode
   - Switch between English and Japanese 
-   
-Change these settings from the overlay accessed via Shift-0, Left-Stick Press, or 3-finger tap
+
+Change these settings from the overlay accessed via Shift-0, Left-Stick Press, or 3-finger tap.
 
 **Where are my saves?**
 - Windows: %USERPROFILE%\Documents\My Games\Committee of Zero\Impacto
 - Linux: ~/.local/share/Committee of Zero/Impacto/saves
 - macOS: ~/Library/Application Support/Committee of Zero/Impacto/saves
 
-**How do I add the game to Steam?**  
+**How do I add the game to Steam?**
 Specify the Impacto executable at the path you specified when installing, add to the launch options `-g cclcc`.
 
-**I forgot to create a Desktop shortcut during the install!**  
+**I forgot to create a Desktop shortcut during the install!**
 If you didn't disable Start Menu shortcut, you can drag and drop it from the start menu to the Desktop. Otherwise you can right click on the Desktop and create a shortcut, using the same parameters as listed in Steam shortcuts.
 
-**Android/Switch support?**  
-Coming Soon
+**Android/Switch support?**
+Coming Soon.
 
-**I bought the Switch versions of the games, can I use them with the port?**  
-Soon
+**Can I use other versions than the PS4 game with the port?**
+Switch asset support will come soon.
+Vita asset support may or may not also come in the future.
 
 # Troubleshooting
 My game is immediately closing.
